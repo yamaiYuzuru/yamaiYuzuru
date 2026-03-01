@@ -1,23 +1,12 @@
 # 
-<div>
-<img src="./assets/icon.png" width="250" align="right">
-<br>
-<br>
-<img src="./assets/yuzuru-aboutme.png" width="500">
-<br>
-
 ✩ ᵕ̈ ིྀ yuzuru •˙ ? ⌗ ⊱<br>
-⋅˚₊‧ ୨୧ ‧₊˚ ⋅ 22years old ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
+⋅˚₊‧ ୨୧ ‧₊˚ ⋅ 22 years old ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
 ⋅˚₊‧ ୨୧ ‧₊˚ ⋅ Hobby Developer ; Baker ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
 ⋅˚₊‧ ୨୧ ‧₊˚ ⋅ From Germany ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
 ⋅˚₊‧ ୨୧ ‧₊˚ ⋅ Girls Love & Romance addicted (Anime/Manga)⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
 ⋅˚₊‧ ୨୧ ‧₊˚ ⋅ Using **TypeScript**, **JavaScript**, **Astro** ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
-⋅˚₊‧ ୨୧ ‧₊˚ ⋅ Familiar with: Windows, Linux (Debian, Kali) ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
+⋅˚₊‧ ୨୧ ‧₊˚ ⋅ Familiar with: Windows, Linux (Debian, Kali, Fedora & Arch) ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
 ⋅˚₊‧ ୨୧ ‧₊˚ ⋅ Understand: German (Native), English (Good) ⋅˚₊‧ ୨୧ ‧₊˚ ⋅<br>
-<img src="./assets/yuzuru-side.png" width="300" align="right" />
-<br/>
-<br/>
-<img src="./assets/yuzuru-repos.png" width="500" />
 <br/>
 <br/>
 - [**yamaiYuzuru/yamaiYuzuru**](https://github.com/yamaiYuzuru/yamaiYuzuru)<br>
@@ -32,6 +21,4 @@ Website for my discord.
 
 ![](https://github-readme-stats.vercel.app/api?username=yamaiyuzuru&show_icons=true&theme=tokyonight)
 
-<sub>All rights of the images goes to their respective owner</sub><br>
-<sub>Thanks to [Misono Mika](https://github.com/misonomikadev) for the inspiration.</sub><br>
-<sub> thank you for reading. wanna join my discord (german)? [Yukisara](https://yukisara.eu).</sub>
+<sub> thank you for reading. wanna join my discord (german)? [Yukisara](https://dc.yukisara.eu).</sub>
