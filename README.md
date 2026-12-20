@@ -16,11 +16,11 @@ Just this readme lol.
 my multipurpose discord bot (under development, 5% ready...)
 - [**yamaiYuzuru/yukisara-website**](https://yukisara.eu)<br>
 Website for my discord.
-- **yamaiYuzuru/sekaipop-calender**
+- **yamaiYuzuru/sekaipop-calender**<br>
 A custom calender app which uses Google Calender API for a friend and myself.
-- **yamaiYuzuru/yuzu-japanese-lernapp**
+- **yamaiYuzuru/yuzu-japanese-lernapp**<br>
 A selfmade app to learn japanese, cause I don't like every other learning app.
-- [**yamaiYuzuru/TeyvatShell**](https://github.com/yamaiYuzuru/TeyvatShell)
+- [**yamaiYuzuru/TeyvatShell**](https://github.com/yamaiYuzuru/TeyvatShell)<br>
 Just a custom Hyprland Theme (still needs to be more customizeable and more)
 <br>
 
